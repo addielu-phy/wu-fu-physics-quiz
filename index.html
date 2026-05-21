@@ -1,0 +1,1814 @@
+﻿<!DOCTYPE html>
+<!-- saved from url=(0016)http://localhost -->
+
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>高雄市立五福國中 — 國二下理化「摩擦力」歷屆經典段考考古題</title>
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="精選高雄市立五福國中近 5 年（108 - 112學年度）八年級下學期第二次與第三次定期評量理化科「摩擦力」經典真題。提供即時線上互動測驗、高解析度科學示意圖與詳細理化觀念解析。">
+  <meta name="keywords" content="五福國中, 國二理化, 八年級理化, 摩擦力, 段考考古題, 歷屆試題, 靜摩擦力, 最大靜摩擦力, 動摩擦力">
+  <meta name="author" content="Antigravity Coding Assistant">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Noto+Sans+TC:wght@300;400;700;900&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+  
+  <style>
+    /* ==========================================================================
+       1. DESIGN SYSTEM & CSS VARIABLES
+       ========================================================================== */
+    :root {
+      --bg-primary: #0b0f19;
+      --bg-secondary: #111827;
+      --glass-bg: rgba(22, 30, 49, 0.7);
+      --glass-border: rgba(255, 255, 255, 0.08);
+      --glass-glow: rgba(99, 102, 241, 0.15);
+      
+      --color-primary: #6366f1; /* Indigo */
+      --color-secondary: #a855f7; /* Purple */
+      --color-accent: #3b82f6; /* Blue */
+      --color-gold: #fbbf24; /* Amber Gold */
+      
+      --color-success: #10b981; /* Emerald Green */
+      --color-error: #ef4444; /* Rose Red */
+      --color-info: #06b6d4; /* Cyan */
+      
+      --text-main: #f3f4f6;
+      --text-muted: #9ca3af;
+      --text-dark: #1f2937;
+      
+      --font-display: 'Outfit', 'Noto Sans TC', sans-serif;
+      --font-body: 'Outfit', 'Noto Sans TC', sans-serif;
+      --font-mono: 'Fira Code', monospace;
+      
+      --radius-sm: 8px;
+      --radius-md: 16px;
+      --radius-lg: 24px;
+      
+      --transition-smooth: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+      --transition-bounce: all 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    }
+
+    /* ==========================================================================
+       2. RESET & BASE STYLES
+       ========================================================================== */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: #0b0f19;
+      color: #f3f4f6;
+      font-family: 'Outfit', 'Noto Sans TC', sans-serif;
+      line-height: 1.6;
+      overflow-x: hidden;
+      position: relative;
+      min-height: 100vh;
+    }
+
+    /* Background Animated Blobs */
+    @supports (filter: blur(140px)) {
+      .bg-blobs {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100vw;
+        height: 100vh;
+        z-index: -2;
+        overflow: hidden;
+        pointer-events: none;
+      }
+      .blob {
+        position: absolute;
+        border-radius: 50%;
+        filter: blur(140px);
+        opacity: 0.15;
+        animation: float 20s infinite alternate ease-in-out;
+      }
+      .blob-1 {
+        top: -10%;
+        right: 10%;
+        width: 500px;
+        height: 500px;
+        background: radial-gradient(circle, #6366f1 0%, transparent 80%);
+      }
+      .blob-2 {
+        bottom: -10%;
+        left: 5%;
+        width: 600px;
+        height: 600px;
+        background: radial-gradient(circle, #a855f7 0%, transparent 80%);
+        animation-delay: -5s;
+        animation-duration: 25s;
+      }
+      .blob-3 {
+        top: 40%;
+        left: 40%;
+        width: 400px;
+        height: 400px;
+        background: radial-gradient(circle, #3b82f6 0%, transparent 80%);
+        animation-delay: -10s;
+        animation-duration: 18s;
+      }
+    }
+
+    @keyframes float {
+      0% { transform: translate(0, 0) scale(1); }
+      50% { transform: translate(40px, -60px) scale(1.1); }
+      100% { transform: translate(-20px, 30px) scale(0.9); }
+    }
+
+    /* Scrollbar Styling */
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #0b0f19;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 4px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #6366f1;
+    }
+
+    /* ==========================================================================
+       3. LAYOUT & GRID
+       ========================================================================== */
+    .container {
+      max-width: 1400px;
+      margin: 0 auto;
+      padding: 2rem 1.5rem;
+      position: relative;
+      z-index: 1;
+    }
+
+    /* Header Styling */
+    header {
+      text-align: center;
+      margin-bottom: 3rem;
+      padding: 2rem;
+      background: rgba(22, 30, 49, 0.7);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 24px;
+      backdrop-filter: blur(12px);
+      box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+      position: relative;
+      overflow: hidden;
+    }
+
+    header::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 4px;
+      background: linear-gradient(90deg, #6366f1, #a855f7, #3b82f6);
+    }
+
+    .school-badge-container {
+      display: flex;
+      justify-content: center;
+      margin-bottom: 1rem;
+    }
+
+    .school-badge {
+      width: 80px;
+      height: 80px;
+      background: linear-gradient(135deg, #111827, #0b0f19);
+      border: 2px solid #6366f1;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 0 20px rgba(99, 102, 241, 0.4);
+      animation: pulse-glow 3s infinite alternate;
+    }
+
+    @keyframes pulse-glow {
+      0% { box-shadow: 0 0 15px rgba(99, 102, 241, 0.3); border-color: #6366f1; }
+      100% { box-shadow: 0 0 30px rgba(168, 85, 247, 0.6); border-color: #a855f7; }
+    }
+
+    .school-title {
+      font-family: 'Outfit', 'Noto Sans TC', sans-serif;
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: #fbbf24;
+      letter-spacing: 2px;
+      margin-bottom: 0.5rem;
+      text-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+    }
+
+    .main-title {
+      font-family: 'Outfit', 'Noto Sans TC', sans-serif;
+      font-size: 2.2rem;
+      font-weight: 900;
+      background: linear-gradient(135deg, #ffffff 30%, #a5b4fc 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 0.75rem;
+      letter-spacing: -0.5px;
+    }
+
+    .sub-title {
+      font-size: 1.1rem;
+      color: #9ca3af;
+      max-width: 600px;
+      margin: 0 auto;
+    }
+
+    /* Main Content Split Layout */
+    .main-layout {
+      display: grid;
+      grid-template-columns: 350px 1fr;
+      gap: 2rem;
+      align-items: start;
+    }
+
+    /* Sticky Sidebar Dashboard */
+    .sidebar {
+      position: sticky;
+      top: 2rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+    }
+
+    /* Glassmorphic Cards */
+    .glass-card {
+      background: rgba(22, 30, 49, 0.7);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 16px;
+      backdrop-filter: blur(16px);
+      box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.25);
+      padding: 1.5rem;
+      transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    .glass-card:hover {
+      border-color: rgba(255, 255, 255, 0.15);
+      box-shadow: 0 12px 40px 0 rgba(99, 102, 241, 0.1);
+    }
+
+    /* ==========================================================================
+       4. DASHBOARD & STATS STYLES
+       ========================================================================== */
+    .dashboard-title {
+      font-family: 'Outfit', 'Noto Sans TC', sans-serif;
+      font-size: 1.2rem;
+      font-weight: 700;
+      margin-bottom: 1.25rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      padding-bottom: 0.5rem;
+      color: #6366f1;
+    }
+
+    .dashboard-title svg {
+      width: 20px;
+      height: 20px;
+      stroke: currentColor;
+      fill: none;
+    }
+
+    /* Circular Progress Container */
+    .radial-progress-container {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      margin: 1rem 0;
+      position: relative;
+    }
+
+    .radial-svg {
+      width: 160px;
+      height: 160px;
+      transform: rotate(-90deg);
+    }
+
+    .radial-bg {
+      fill: none;
+      stroke: rgba(255, 255, 255, 0.05);
+      stroke-width: 12;
+    }
+
+    .radial-fill {
+      fill: none;
+      stroke: url(#progressGradient);
+      stroke-width: 12;
+      stroke-linecap: round;
+      stroke-dasharray: 440;
+      stroke-dashoffset: 440; /* Animates via JS */
+      transition: stroke-dashoffset 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    .radial-text {
+      position: absolute;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .radial-percentage {
+      font-family: 'Outfit', 'Noto Sans TC', sans-serif;
+      font-size: 2rem;
+      font-weight: 800;
+      color: #fff;
+    }
+
+    .radial-label {
+      font-size: 0.75rem;
+      color: #9ca3af;
+      margin-top: -2px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    /* Stats Grid */
+    .stats-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+      margin-top: 1.5rem;
+    }
+
+    .stat-box {
+      background: rgba(255, 255, 255, 0.02);
+      border: 1px solid rgba(255, 255, 255, 0.04);
+      border-radius: 8px;
+      padding: 0.75rem;
+      text-align: center;
+      transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    .stat-box:hover {
+      background: rgba(255, 255, 255, 0.05);
+    }
+
+    .stat-value {
+      font-family: 'Outfit', 'Noto Sans TC', sans-serif;
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: #fff;
+    }
+
+    .stat-label {
+      font-size: 0.75rem;
+      color: #9ca3af;
+      margin-top: 2px;
+    }
+
+    /* Badge Display Area */
+    .badge-display {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      padding: 1.25rem;
+      background: linear-gradient(135deg, rgba(99, 102, 241, 0.05), rgba(168, 85, 247, 0.05));
+      border: 1px solid rgba(99, 102, 241, 0.15);
+      border-radius: 16px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .badge-display::after {
+      content: '';
+      position: absolute;
+      width: 150px;
+      height: 150px;
+      background: radial-gradient(circle, rgba(99, 102, 241, 0.1) 0%, transparent 70%);
+      top: -30%;
+      right: -30%;
+      pointer-events: none;
+    }
+
+    .badge-icon {
+      width: 64px;
+      height: 64px;
+      margin-bottom: 0.75rem;
+      filter: drop-shadow(0 0 10px rgba(251, 191, 36, 0.5));
+      animation: float-badge 4s infinite ease-in-out;
+    }
+
+    @keyframes float-badge {
+      0% { transform: translateY(0); }
+      50% { transform: translateY(-8px); }
+      100% { transform: translateY(0); }
+    }
+
+    .badge-name {
+      font-family: 'Outfit', 'Noto Sans TC', sans-serif;
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: #fbbf24;
+      margin-bottom: 4px;
+    }
+
+    .badge-desc {
+      font-size: 0.8rem;
+      color: #9ca3af;
+    }
+
+    /* Year Filter Pills */
+    .filter-group {
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+    }
+
+    .filter-btn {
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid rgba(255, 255, 255, 0.05);
+      color: #f3f4f6;
+      padding: 0.75rem 1rem;
+      border-radius: 8px;
+      cursor: pointer;
+      text-align: left;
+      font-family: 'Outfit', 'Noto Sans TC', sans-serif;
+      font-size: 0.9rem;
+      font-weight: 600;
+      transition: all 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .filter-btn:hover {
+      background: rgba(255, 255, 255, 0.08);
+      border-color: rgba(255, 255, 255, 0.15);
+      transform: translateX(4px);
+    }
+
+    .filter-btn.active {
+      background: linear-gradient(90deg, #6366f1, #a855f7);
+      border-color: transparent;
+      color: white;
+      box-shadow: 0 4px 15px rgba(99, 102, 241, 0.3);
+    }
+
+    .filter-count {
+      font-size: 0.75rem;
+      padding: 2px 8px;
+      border-radius: 20px;
+      background: rgba(0, 0, 0, 0.2);
+      color: #9ca3af;
+    }
+
+    .filter-btn.active .filter-count {
+      color: #fff;
+      background: rgba(255, 255, 255, 0.2);
+    }
+
+    /* ==========================================================================
+       5. QUESTION CARD STYLES
+       ========================================================================== */
+    .questions-container {
+      display: flex;
+      flex-direction: column;
+      gap: 2rem;
+    }
+
+    .question-card {
+      background: rgba(22, 30, 49, 0.7);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 16px;
+      backdrop-filter: blur(16px);
+      box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.2);
+      padding: 2rem;
+      transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+      position: relative;
+      overflow: hidden;
+      animation: fade-in-up 0.6s cubic-bezier(0.4, 0, 0.2, 1) both;
+    }
+
+    @keyframes fade-in-up {
+      from {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .question-card.answered-correct {
+      border-color: #10b981;
+      box-shadow: 0 8px 32px 0 rgba(16, 185, 129, 0.15);
+    }
+
+    .question-card.answered-incorrect {
+      border-color: #ef4444;
+      box-shadow: 0 8px 32px 0 rgba(239, 68, 68, 0.15);
+      animation: shake 0.5s ease-in-out;
+    }
+
+    @keyframes shake {
+      0%, 100% { transform: translateX(0); }
+      20%, 60% { transform: translateX(-8px); }
+      40%, 80% { transform: translateX(8px); }
+    }
+
+    /* Question Header Badges */
+    .question-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 1.25rem;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+      padding-bottom: 0.75rem;
+    }
+
+    .badge-pill-group {
+      display: flex;
+      gap: 0.5rem;
+    }
+
+    .badge-pill {
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 0.25rem 0.75rem;
+      border-radius: 20px;
+      letter-spacing: 0.5px;
+    }
+
+    .badge-year {
+      background: rgba(99, 102, 241, 0.15);
+      color: #a5b4fc;
+      border: 1px solid rgba(99, 102, 241, 0.3);
+    }
+
+    .badge-difficulty-easy {
+      background: rgba(16, 185, 129, 0.15);
+      color: #6ee7b7;
+      border: 1px solid rgba(16, 185, 129, 0.3);
+    }
+
+    .badge-difficulty-medium {
+      background: rgba(245, 158, 11, 0.15);
+      color: #fde047;
+      border: 1px solid rgba(245, 158, 11, 0.3);
+    }
+
+    .badge-difficulty-hard {
+      background: rgba(239, 68, 68, 0.15);
+      color: #fca5a5;
+      border: 1px solid rgba(239, 68, 68, 0.3);
+    }
+
+    .question-number {
+      font-family: 'Fira Code', monospace;
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: #9ca3af;
+    }
+
+    /* Question Text & Math rendering */
+    .question-text {
+      font-size: 1.15rem;
+      font-weight: 600;
+      color: #fff;
+      margin-bottom: 1.5rem;
+      text-shadow: 0 1px 2px rgba(0,0,0,0.4);
+    }
+
+    .question-text code {
+      font-family: 'Fira Code', monospace;
+      background: rgba(255, 255, 255, 0.06);
+      padding: 2px 6px;
+      border-radius: 4px;
+      color: #fbbf24;
+    }
+
+    /* Embedded SVG Scientific Illustration Container */
+    .diagram-container {
+      display: flex;
+      justify-content: center;
+      background: rgba(15, 23, 42, 0.6);
+      border: 1px solid rgba(255, 255, 255, 0.05);
+      border-radius: 16px;
+      padding: 1.5rem;
+      margin-bottom: 1.5rem;
+      box-shadow: inset 0 2px 10px rgba(0,0,0,0.5);
+    }
+
+    .diagram-container svg {
+      max-width: 100%;
+      height: auto;
+    }
+
+    /* Options List Grid */
+    .options-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 0.75rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .option-button {
+      background: rgba(255, 255, 255, 0.02);
+      border: 1px solid rgba(255, 255, 255, 0.06);
+      color: #f3f4f6;
+      padding: 1rem 1.25rem;
+      border-radius: 8px;
+      cursor: pointer;
+      font-family: 'Outfit', 'Noto Sans TC', sans-serif;
+      font-size: 0.95rem;
+      text-align: left;
+      transition: all 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+      position: relative;
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .option-button:hover {
+      background: rgba(255, 255, 255, 0.07);
+      border-color: rgba(255, 255, 255, 0.15);
+      transform: translateY(-2px);
+    }
+
+    .option-prefix {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.08);
+      font-family: 'Outfit', 'Noto Sans TC', sans-serif;
+      font-weight: 700;
+      font-size: 0.85rem;
+      color: #9ca3af;
+      transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    .option-button:hover .option-prefix {
+      background: #6366f1;
+      color: white;
+    }
+
+    /* Option feedback states */
+    .option-button.correct {
+      background: rgba(16, 185, 129, 0.15) !important;
+      border-color: #10b981 !important;
+      color: #fff;
+    }
+
+    .option-button.correct .option-prefix {
+      background: #10b981 !important;
+      color: white;
+    }
+
+    .option-button.incorrect {
+      background: rgba(239, 68, 68, 0.15) !important;
+      border-color: #ef4444 !important;
+      color: #fff;
+    }
+
+    .option-button.incorrect .option-prefix {
+      background: #ef4444 !important;
+      color: white;
+    }
+
+    /* Disabled options after answer */
+    .option-button.disabled {
+      pointer-events: none;
+      opacity: 0.6;
+    }
+
+    .option-button.disabled.correct, .option-button.disabled.incorrect {
+      opacity: 1;
+    }
+
+    /* Explanation Area (Accordion Box) */
+    .explanation-box {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+      border-radius: 8px;
+      background: linear-gradient(135deg, rgba(99, 102, 241, 0.06) 0%, rgba(168, 85, 247, 0.06) 100%);
+      border: 0 solid rgba(99, 102, 241, 0.15);
+    }
+
+    .explanation-box.show {
+      max-height: 1000px;
+      border-width: 1px;
+      margin-top: 1rem;
+      padding: 1.25rem;
+    }
+
+    .explanation-header {
+      font-family: 'Outfit', 'Noto Sans TC', sans-serif;
+      font-size: 1rem;
+      font-weight: 700;
+      color: #fbbf24;
+      margin-bottom: 0.5rem;
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+
+    .explanation-header svg {
+      width: 18px;
+      height: 18px;
+      stroke: currentColor;
+      fill: none;
+    }
+
+    .explanation-text {
+      font-size: 0.95rem;
+      color: #f3f4f6;
+    }
+
+    .explanation-text strong {
+      color: #6366f1;
+    }
+
+    .explanation-text p {
+      margin-bottom: 0.5rem;
+    }
+
+    .explanation-text p:last-child {
+      margin-bottom: 0;
+    }
+
+    /* Empty state when filtering */
+    .no-results {
+      text-align: center;
+      padding: 4rem 2rem;
+      font-size: 1.2rem;
+      color: #9ca3af;
+      background: rgba(22, 30, 49, 0.7);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 16px;
+    }
+
+    /* ==========================================================================
+       6. ACCORDION CHEATSHEET
+       ========================================================================== */
+    .cheatsheet-section {
+      margin-top: 4rem;
+    }
+
+    .cheatsheet-title {
+      font-family: 'Outfit', 'Noto Sans TC', sans-serif;
+      font-size: 1.75rem;
+      font-weight: 800;
+      margin-bottom: 1.5rem;
+      text-align: center;
+      background: linear-gradient(90deg, #fff, #6366f1, #fff);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .cheatsheet-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .accordion-item {
+      background: rgba(22, 30, 49, 0.7);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 16px;
+      overflow: hidden;
+      transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    .accordion-item:hover {
+      border-color: rgba(99, 102, 241, 0.3);
+    }
+
+    .accordion-header {
+      padding: 1.25rem 1.5rem;
+      font-family: 'Outfit', 'Noto Sans TC', sans-serif;
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: #fff;
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    .accordion-header:hover {
+      background: rgba(255, 255, 255, 0.02);
+    }
+
+    .accordion-icon {
+      width: 20px;
+      height: 20px;
+      stroke: #6366f1;
+      stroke-width: 2.5;
+      fill: none;
+      transition: transform 0.3s ease;
+    }
+
+    .accordion-item.active .accordion-icon {
+      transform: rotate(180deg);
+      stroke: #a855f7;
+    }
+
+    .accordion-content {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+      padding: 0 1.5rem;
+      font-size: 0.95rem;
+      color: #9ca3af;
+    }
+
+    .accordion-item.active .accordion-content {
+      max-height: 500px;
+      padding-bottom: 1.5rem;
+      border-top: 1px solid rgba(255, 255, 255, 0.04);
+      padding-top: 1.25rem;
+    }
+
+    .cheatsheet-list {
+      list-style-type: none;
+    }
+
+    .cheatsheet-list li {
+      margin-bottom: 0.75rem;
+      position: relative;
+      padding-left: 1.25rem;
+      line-height: 1.5;
+    }
+
+    .cheatsheet-list li::before {
+      content: '✓';
+      position: absolute;
+      left: 0;
+      color: #6366f1;
+      font-weight: bold;
+    }
+
+    .cheatsheet-list li strong {
+      color: #fff;
+    }
+
+    /* Footer Styling */
+    footer {
+      text-align: center;
+      margin-top: 5rem;
+      padding: 2rem 0;
+      border-top: 1px solid rgba(255, 255, 255, 0.05);
+      color: #9ca3af;
+      font-size: 0.9rem;
+    }
+
+    footer a {
+      color: #6366f1;
+      text-decoration: none;
+      transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    footer a:hover {
+      color: #a855f7;
+      text-decoration: underline;
+    }
+
+    /* ==========================================================================
+       7. RESPONSIVE DESIGN (MEDIA QUERIES)
+       ========================================================================== */
+    @media (max-width: 1024px) {
+      .main-layout {
+        grid-template-columns: 1fr;
+      }
+      
+      .sidebar {
+        position: relative;
+        top: 0;
+      }
+      
+      .stats-grid {
+        grid-template-columns: repeat(4, 1fr);
+      }
+    }
+
+    @media (max-width: 768px) {
+      .main-title {
+        font-size: 1.75rem;
+      }
+      
+      .stats-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+      
+      .container {
+        padding: 1rem;
+      }
+    }
+  
+    /* Compatibility Warning Banner */
+    .ie-banner {
+      background-color: #fbbf24;
+      color: #0f172a;
+      padding: 12px 24px;
+      text-align: center;
+      font-weight: bold;
+      font-size: 15px;
+      border-bottom: 2px solid #d97706;
+      display: block;
+      font-family: sans-serif;
+      position: relative;
+      z-index: 9999;
+    }
+    @supports (display: grid) {
+      .ie-banner {
+        display: none !important;
+      }
+    }
+    </style>
+</head>
+<body>
+  <!-- Compatibility Warning Banner -->
+  <div class="ie-banner" id="ieBanner">
+    ⚠️ 偵測到您目前正在使用較舊的瀏覽器（或 IE 相容性模式）開啟此網頁。為了獲得最佳的互動美感與完整功能，建議您使用最新版的 Microsoft Edge、Google Chrome 或 Firefox 開啟此網頁！
+  </div>
+
+
+  <!-- Background Animated Blobs -->
+  <div class="bg-blobs">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+  </div>
+
+  <div class="container">
+    
+    <!-- ==========================================================================
+         HEADER
+         ========================================================================== -->
+    <header>
+      <div class="school-badge-container">
+        <div class="school-badge">
+          <!-- Science/Physics themed SVG icon inside school badge -->
+          <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#fbbf24" stroke-width="2">
+            <ellipse cx="12" cy="12" rx="3" ry="9" transform="rotate(30 12 12)" stroke="#a855f7" />
+            <ellipse cx="12" cy="12" rx="3" ry="9" transform="rotate(90 12 12)" stroke="#6366f1" />
+            <ellipse cx="12" cy="12" rx="3" ry="9" transform="rotate(150 12 12)" stroke="#3b82f6" />
+            <circle cx="12" cy="12" r="2" fill="#fbbf24" />
+          </svg>
+        </div>
+      </div>
+      <div class="school-title">高雄市立五福國民中學</div>
+      <h1 class="main-title">國二下學期理化「摩擦力」歷屆經典段考試題</h1>
+      <p class="sub-title">精選近 5 年（108-112學年度）定期評量高頻真題，配合高精度示意圖與即時答題解析，帶你徹底征服力學大魔王！</p>
+    </header>
+
+    <!-- ==========================================================================
+         MAIN LAYOUT
+         ========================================================================== -->
+    <main class="main-layout">
+      
+      <!-- SIDEBAR DASHBOARD -->
+      <section class="sidebar">
+        
+        <!-- Score Dashboard -->
+        <div class="glass-card">
+          <h2 class="dashboard-title">
+            <svg viewBox="0 0 24 24"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6" stroke-width="2" stroke-linecap="round"/></svg>
+            個人學習看板
+          </h2>
+          
+          <div class="radial-progress-container">
+            <svg class="radial-svg">
+              <defs>
+                <linearGradient id="progressGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#6366f1" />
+                  <stop offset="100%" stop-color="#a855f7" />
+                </linearGradient>
+              </defs>
+              <circle class="radial-bg" cx="80" cy="80" r="70" />
+              <circle id="radialProgressBar" class="radial-fill" cx="80" cy="80" r="70" />
+            </svg>
+            <div class="radial-text">
+              <span id="scorePercentage" class="radial-percentage">0%</span>
+              <span class="radial-label">答對率</span>
+            </div>
+          </div>
+          
+          <div class="stats-grid">
+            <div class="stat-box">
+              <div id="statAnswered" class="stat-value">0</div>
+              <div class="stat-label">已答題</div>
+            </div>
+            <div class="stat-box">
+              <div id="statTotal" class="stat-value">15</div>
+              <div class="stat-label">總題數</div>
+            </div>
+            <div class="stat-box">
+              <div id="statCorrect" class="stat-value" style="color: #10b981; color: var(--color-success)">0</div>
+              <div class="stat-label">答對</div>
+            </div>
+            <div class="stat-box">
+              <div id="statIncorrect" class="stat-value" style="color: #ef4444; color: var(--color-error)">0</div>
+              <div class="stat-label">答錯</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Badges Card -->
+        <div class="glass-card">
+          <h2 class="dashboard-title">
+            <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="7" stroke-width="2"/><path d="M8.21 13.89L7 23l5-3 5 3-1.21-9.12" stroke-width="2" stroke-linejoin="round"/></svg>
+            解鎖榮譽勳章
+          </h2>
+          <div class="badge-display">
+            <!-- Glowing Trophy SVG inside badge -->
+            <svg id="badgeIcon" class="badge-icon" viewBox="0 0 24 24" fill="none">
+              <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6M18 9h1.5a2.5 2.5 0 0 0 0-5H18M4 22h16M10 14.66V17c0 .55.45 1 1 1h2c.55 0 1-.45 1-1v-2.34M12 2a5 5 0 0 1 5 5v3c0 2.2-1.8 4-4 4h-2c-2.2 0-4-1.8-4-4V7a5 5 0 0 1 5-5z" stroke="#fbbf24" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+            <div id="badgeName" class="badge-name">力學萌新</div>
+            <div id="badgeDesc" class="badge-desc">起步走！摩擦力的世界大門已為你開啟。</div>
+          </div>
+        </div>
+        
+        <!-- Year Filters -->
+        <div class="glass-card">
+          <h2 class="dashboard-title">
+            <svg viewBox="0 0 24 24"><path d="M22 3H2l8 9.46V19l4 2v-8.54L22 3z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            學年度篩選器
+          </h2>
+          <div class="filter-group">
+            <button class="filter-btn active" data-filter="all">
+              <span>全部學年度考古題</span>
+              <span id="countAll" class="filter-count">15</span>
+            </button>
+            <button class="filter-btn" data-filter="112">
+              <span>112 學年度精選</span>
+              <span id="count112" class="filter-count">0</span>
+            </button>
+            <button class="filter-btn" data-filter="111">
+              <span>111 學年度精選</span>
+              <span id="count111" class="filter-count">0</span>
+            </button>
+            <button class="filter-btn" data-filter="110">
+              <span>110 學年度精選</span>
+              <span id="count110" class="filter-count">0</span>
+            </button>
+            <button class="filter-btn" data-filter="109">
+              <span>109 學年度精選</span>
+              <span id="count109" class="filter-count">0</span>
+            </button>
+            <button class="filter-btn" data-filter="108">
+              <span>108 學年度精選</span>
+              <span id="count108" class="filter-count">0</span>
+            </button>
+          </div>
+        </div>
+        
+      </section>
+
+      <!-- QUESTIONS MAIN CONTAINER -->
+      <section class="questions-container" id="questionsContainer">
+        <!-- Rendered dynamically by javascript -->
+      </section>
+
+    </main>
+
+    <!-- ==========================================================================
+         QUICK CHEATSHEET & ACCORDION
+         ========================================================================== -->
+    <section class="cheatsheet-section">
+      <h2 class="cheatsheet-title">💡 摩擦力核心知識圖卡與考點速記</h2>
+      
+      <div class="cheatsheet-grid">
+        
+        <!-- Accordion Item 1 -->
+        <div class="accordion-item">
+          <div class="accordion-header">
+            <span>1. 靜摩擦力 (Static Friction) — 平衡與拉力的角力</span>
+            <svg class="accordion-icon" viewBox="0 0 24 24"><path d="M19 9l-7 7-7-7" /></svg>
+          </div>
+          <div class="accordion-content">
+            <ul class="cheatsheet-list">
+              <li><strong>定義</strong>：當物體受外力，但<strong>仍然保持靜止</strong>時，接觸面阻止物體運動的摩擦力。</li>
+              <li><strong>大小公式</strong>：<code>f_s = F_外力</code>（靜止時，水平外力多大，靜摩擦力就是多大，此時合力為 0）。</li>
+              <li><strong>特性</strong>：非定值，會隨外力的增加而等值變大，方向永遠與「運動趨勢方向」相反。</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Accordion Item 2 -->
+        <div class="accordion-item">
+          <div class="accordion-header">
+            <span>2. 最大靜摩擦力 (Max Static Friction) — 移動的臨界臨界點</span>
+            <svg class="accordion-icon" viewBox="0 0 24 24"><path d="M19 9l-7 7-7-7" /></svg>
+          </div>
+          <div class="accordion-content">
+            <ul class="cheatsheet-list">
+              <li><strong>定義</strong>：當外力逐漸增加，物體<strong>即將滑動的瞬間</strong>，此時的靜摩擦力達到最大限制。</li>
+              <li><strong>大小影響</strong>：與<strong>接觸面的粗糙程度</strong>以及<strong>正向力 (垂直作用力)</strong> 成正比。</li>
+              <li><strong>無關因素</strong>：與<strong>接觸面積大小</strong>無關，不論磚塊是平放、側放或立放，最大靜摩擦力均相同。</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Accordion Item 3 -->
+        <div class="accordion-item">
+          <div class="accordion-header">
+            <span>3. 動摩擦力 (Kinetic Friction) — 滾滾向前的固定阻力</span>
+            <svg class="accordion-icon" viewBox="0 0 24 24"><path d="M19 9l-7 7-7-7" /></svg>
+          </div>
+          <div class="accordion-content">
+            <ul class="cheatsheet-list">
+              <li><strong>定義</strong>：當物體克服最大靜摩擦力，<strong>已經開始滑動</strong>之後所受到的摩擦力。</li>
+              <li><strong>大小特性</strong>：一旦物體開始移動，動摩擦力即為<strong>定值</strong>，通常<strong>小於</strong>最大靜摩擦力。</li>
+              <li><strong>無關因素</strong>：與<strong>物體移動速度</strong>、<strong>外力大小</strong>、<strong>接觸面積</strong>皆無關。</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Accordion Item 4 -->
+        <div class="accordion-item">
+          <div class="accordion-header">
+            <span>4. 生活應用考點 — 人行前進與自行車分析</span>
+            <svg class="accordion-icon" viewBox="0 0 24 24"><path d="M19 9l-7 7-7-7" /></svg>
+          </div>
+          <div class="accordion-content">
+            <ul class="cheatsheet-list">
+              <li><strong>人向前走路</strong>：人腳底給地面向後的作用力，地面反作用力給腳底一個<strong>向前</strong>的靜摩擦力，這正是人前進的推動力。</li>
+              <li><strong>自行車摩擦力</strong>：後輪驅動輪給地面向後的力，因此受地面<strong>向前</strong>摩擦力；前輪被動輪前進，受地面<strong>向後</strong>摩擦力。</li>
+              <li><strong>拔河制勝關鍵</strong>：並非用力拉繩子，而是全體隊員向後傾斜並用力下蹬以增加對地面的<strong>正向力</strong>，進而增大<strong>最大靜摩擦力</strong>防止位移。</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         FOOTER
+         ========================================================================== -->
+    <footer>
+      <p>© 2026 高雄市立五福國民中學理化複習專頁 | 網頁由 <a href="#">Antigravity AI 助教</a> 精心製作</p>
+      <p style="font-size: 0.8rem; margin-top: 0.5rem; color: rgba(255,255,255,0.3)">本網頁所收錄試題經學術研究整理重現，僅供自主學習練習使用</p>
+    </footer>
+
+  </div>
+
+  <!-- ==========================================================================
+       8. JAVASCRIPT: DATA & INTERACTIVE LOGIC
+       ========================================================================== -->
+  <script>
+    // --------------------------------------------------------------------------
+    // 8.1 15 題摩擦力考古題數據集
+    // --------------------------------------------------------------------------
+    var questionsData = [
+      {
+        id: 1,
+        year: "112",
+        difficulty: "medium",
+        diffLabel: "中",
+        source: "112 學年度下學期第二次段考精選",
+        text: "在水平面上放一個重量為 200 gw 的木塊，當施以 40 gw 的水平拉力時，木塊仍保持靜止；若施以 80 gw 的水平拉力時，木塊剛好開始滑動；當木塊滑動後，施以 60 gw 的拉力即可以使木塊保持等速度運動。請問下列敘述何者<strong>錯誤</strong>？",
+        options: [
+          "當施以 30 gw 水平拉力時，木塊受到的摩擦力為 30 gw",
+          "木塊與接觸面的最大靜摩擦力為 80 gw",
+          "木塊滑動後，受到的動摩擦力為 60 gw",
+          "當施以 100 gw 水平拉力時，木塊受到的摩擦力為 80 gw"
+        ],
+        correctAnswer: 3, // Index 3 is D
+        explanation: "當木塊開始滑動後，不論水平拉力如何增加（本選項中為 100 gw，大於最大靜摩擦力 80 gw），木塊在運動狀態下所受到的摩擦力為<strong>動摩擦力</strong>。本題中動摩擦力為常數 <code>60 gw</code>，因此施力 100 gw 時木塊受到的摩擦力應為 60 gw，而非 80 gw。故選 <strong>(D)</strong>。"
+      },
+      {
+        id: 2,
+        year: "112",
+        difficulty: "hard",
+        diffLabel: "難",
+        source: "112 學年度下學期第二次段考精選",
+        text: "承上題（原本木塊重 200 gw，最大靜摩擦力 80 gw，動摩擦力 60 gw），若在該木塊上方再疊加一個重量為 100 gw 的砝碼，並重複該摩擦力拉力實驗，則下列何者正確？",
+        options: [
+          "當施以 40 gw 的水平拉力時，木塊會開始向右運動",
+          "此時木塊與接觸面的最大靜摩擦力仍為 80 gw",
+          "此時木塊與接觸面的最大靜摩擦力會變為 120 gw",
+          "此時木塊滑動後，受到的動摩擦力依然為 60 gw"
+        ],
+        correctAnswer: 2, // Index 2 is C
+        explanation: "最大靜摩擦力與接觸面間的<strong>正向力</strong>成正比。原本木塊重量為 200 gw，正向力為 200 gw，此時最大靜摩擦力為 80 gw。<br>當在上方放置 100 gw 砝碼後，總正向力變為 <code>200 + 100 = 300 gw</code>（為原來的 1.5 倍）。<br>因此新的最大靜摩擦力變為原本的 1.5 倍，即 <code>80 × 1.5 = 120 gw</code>。同理，新的動摩擦力也會變為 <code>60 × 1.5 = 90 gw</code>。<br>當施拉力 40 gw 時（未達新的最大靜摩擦力 120 gw），木塊依然保持靜止。故正確答案為 <strong>(C)</strong>。"
+      },
+      {
+        id: 3,
+        year: "111",
+        difficulty: "easy",
+        diffLabel: "易",
+        source: "111 學年度下學期第二次段考精選",
+        text: "小明將一個重量為 500 gw 的字典用手水平壓在垂直牆壁上，如圖所示。當手施加 1000 gw 的水平力時，字典依然靜止於牆壁上，此時字典與牆壁之間的靜摩擦力大小與方向為何？",
+        hasDiagram: true,
+        diagramType: "dictionary",
+        options: [
+          "500 gw，方向向上",
+          "500 gw，方向向下",
+          "1000 gw，方向向上",
+          "1000 gw，方向水平向右"
+        ],
+        correctAnswer: 0, // Index 0 is A
+        explanation: "字典保持靜止，代表字典受到的<strong>合力為 0</strong>。<br>在垂直方向上，字典受到<strong>向下的重力 (500 gw)</strong> 以及牆壁給予字典<strong>向上的靜摩擦力</strong>。這兩個力互為平衡力，因此靜摩擦力的大小必然等於字典的重量，即 <code>500 gw</code>，方向向上。水平方向的手施力 (1000 gw) 則是與牆壁給予字典的垂直支撐力 (正向力 1000 gw) 相平衡。故選 <strong>(A)</strong>。"
+      },
+      {
+        id: 4,
+        year: "111",
+        difficulty: "medium",
+        diffLabel: "中",
+        source: "111 學年度下學期第二次段考精選",
+        text: "承上題，若小明覺得手痠，但依然用力將水平施力增加為 1500 gw，而字典在牆壁上依然保持著靜止不動，則此時字典受到的靜摩擦力大小為多少？",
+        options: [
+          "變大，變為 1500 gw",
+          "變小，變為 300 gw",
+          "不變，依然為 500 gw",
+          "變為 0，因為施力增加了"
+        ],
+        correctAnswer: 2, // Index 2 is C
+        explanation: "只要字典依然<strong>保持靜止</strong>，其垂直方向的力學平衡就不變，靜摩擦力依然要與向下的重力（字典重量 500 gw）大小相等、方向相反。因此，不論水平推力如何增加，字典受到的靜摩擦力依然為 <code>500 gw</code>。水平推力的增加只會增加最大靜摩擦力的上限，但在此時並不會改變實際產生的靜摩擦力。故選 <strong>(C)</strong>。"
+      },
+      {
+        id: 5,
+        year: "110",
+        difficulty: "easy",
+        diffLabel: "易",
+        source: "110 學年度下學期第二次段考精選",
+        text: "當我們在水平柏油路面上向前步行時，我們的腳底與路面之間的摩擦力方向為何？",
+        options: [
+          "向前",
+          "向後",
+          "向上",
+          "向下"
+        ],
+        correctAnswer: 0, // Index 0 is A
+        explanation: "人要向前走路時，腳底會用力向後蹬地面，此時腳底給地面一個向後的作用力；根據牛頓第三運動定律（反作用力），地面會給人腳底一個<strong>水平向前</strong>的反作用力。這個水平向前的反作用力，正是阻礙腳底相對於地面向後滑動趨勢的<strong>靜摩擦力</strong>，也是推動人前進的動力來源。故選 <strong>(A)</strong>。"
+      },
+      {
+        id: 6,
+        year: "110",
+        difficulty: "hard",
+        diffLabel: "難",
+        source: "110 學年度下學期第二次段考精選",
+        text: "騎著一輛「後輪驅動」的腳踏車向前進時，關於腳踏車的前輪與後輪胎所受到的地面摩擦力方向，下列敘述何者正確？",
+        options: [
+          "前輪所受摩擦力向前，後輪所受摩擦力向後",
+          "前輪所受摩擦力向後，後輪所受摩擦力向前",
+          "前輪與後輪所受摩擦力均向前",
+          "前輪與後輪所受摩擦力均向後"
+        ],
+        correctAnswer: 1, // Index 1 is B
+        explanation: "後輪驅動的腳踏車中，前輪與後輪受力本質不同：<br>1. <strong>後輪為驅動輪</strong>：鏈條帶動後輪主動旋轉，輪胎下端相對於地面有向後滑動的趨勢，因此地面會給後輪一個<strong>向前</strong>的摩擦力，此摩擦力是推動整輛車前進的推動力。<br>2. <strong>前輪為被動輪</strong>：前輪沒有被鏈條驅動，它之所以向前滾動是因為整輛車被後輪推著前進。前輪在滾動過程中，地面會阻止其向前移動，因此地面對前輪產生一個<strong>向後</strong>的阻礙滾動摩擦力。<br>故選 <strong>(B)</strong>。"
+      },
+      {
+        id: 7,
+        year: "109",
+        difficulty: "easy",
+        diffLabel: "易",
+        source: "109 學年度下學期第二次段考精選",
+        text: "將同一塊均勻的長方體紅磚以三種不同的方式（平放、側放、立放）置於同一個粗糙水平桌面上，如下圖所示。當小明分別用彈簧秤水平拉動磚塊時，所測得的最大靜摩擦力分別為 <code>f_1, f_2, f_3</code>，則其大小關係為何？",
+        hasDiagram: true,
+        diagramType: "brick",
+        options: [
+          "f_1 > f_2 > f_3",
+          "f_1 < f_2 < f_3",
+          "f_1 = f_2 = f_3",
+          "無法判斷，需知道長寬高之比例"
+        ],
+        correctAnswer: 2, // Index 2 is C
+        explanation: "最大靜摩擦力的大小僅與<strong>接觸面的粗糙程度</strong>以及垂直於接觸面的<strong>正向力</strong>（在本題水平桌面上即為紅磚的重力）有關，而與兩物體接觸面的<strong>面積大小無關</strong>。<br>因為不論以何種方式放置，紅磚重量相同（正向力相同）且桌面材質一樣（粗糙度相同），所以最大靜摩擦力皆相等，即 <code>f_1 = f_2 = f_3</code>。故選 <strong>(C)</strong>。"
+      },
+      {
+        id: 8,
+        year: "109",
+        difficulty: "medium",
+        diffLabel: "中",
+        source: "109 學年度下學期第二次段考精選",
+        text: "一個重量為 50 kgw 的鐵箱置於粗糙水平地板上，已知最大靜摩擦力為 20 kgw，動摩擦力為 15 kgw。若小華施以 30 kgw 的水平推力推動鐵箱後，鐵箱開始向前運動，則此時鐵箱在運動過程中所受到的摩擦力大小為多少 kgw？",
+        options: [
+          "30 kgw",
+          "20 kgw",
+          "15 kgw",
+          "10 kgw"
+        ],
+        correctAnswer: 2, // Index 2 is C
+        explanation: "當施以 30 kgw 的水平推力時，因為 <code>30 kgw > 最大靜摩擦力 20 kgw</code>，鐵箱會被克服阻力並開始向前滑動。<br>一旦物體<strong>開始運動後</strong>，其與地面接觸產生的阻力便會轉變為<strong>動摩擦力</strong>。動摩擦力在運動過程中為定值，本題給定動摩擦力為 <code>15 kgw</code>，因此不論此時推力是 30 kgw 還是更大，滑動中的鐵箱受到的摩擦力大小依然是 15 kgw。故選 <strong>(C)</strong>。"
+      },
+      {
+        id: 9,
+        year: "108",
+        difficulty: "easy",
+        diffLabel: "易",
+        source: "108 學年度下學期期末考精選",
+        text: "下列哪一種日常生活中的做法，其主要目的「<strong>不是</strong>」為了減少摩擦力？",
+        options: [
+          "在生鏽的腳踏車鐵鍊上塗抹潤滑油",
+          "在沉重的行李箱底部安裝可滾動的輪子",
+          "體操運動員在手掌上塗抹碳酸鎂粉（滑石粉／止滑粉）",
+          "氣墊船底向地面噴出高壓氣流，使船體微微懸浮"
+        ],
+        correctAnswer: 2, // Index 2 is C
+        explanation: "(A) 塗抹潤滑油可以填平金屬凹凸表面，使表面光滑以減少摩擦力；(B) 安裝滾輪是將滑動摩擦改變為「滾動摩擦」，大幅減少摩擦力；(D) 氣墊船噴氣是為了使船體與水面分離，以空氣層隔絕接觸以減少摩擦力。<br>而 (C) 體操運動員塗抹止滑粉，是為了吸收手掌汗水、增加手部與單雙槓之間的<strong>粗糙度</strong>，藉此「<strong>增加最大靜摩擦力</strong>」來防止手滑摔落。故選 <strong>(C)</strong>。"
+      },
+      {
+        id: 10,
+        year: "108",
+        difficulty: "medium",
+        diffLabel: "中",
+        source: "108 學年度下學期期末考精選",
+        text: "某生拉著一個重 10 kgw 的行李箱，在水平地面上以 <code>2 m/s</code> 的<strong>等速度</strong>向前行走。若施力為水平方向且大小為 3 kgw，則關於此時行李箱受到的合力與摩擦力大小，下列何者正確？",
+        options: [
+          "合力為 10 kgw，摩擦力為 3 kgw",
+          "合力為 0 kgw，摩擦力為 3 kgw",
+          "合力為 3 kgw，摩擦力為 0 kgw",
+          "合力為 0 kgw，摩擦力為 0 kgw"
+        ],
+        correctAnswer: 1, // Index 1 is B
+        explanation: "因為行李箱在水平地面上做「<strong>等速度運動</strong>」，根據牛頓第一運動定律，等速度狀態下物體所受的<strong>合力必為 0</strong>。<br>此時水平方向上有一個向前的拉力 3 kgw，既然合力為 0，表示水平方向上一定有另一個大小相等、方向相反的力與拉力抵消。這個力就是行李箱所受的動摩擦力，大小必然等於拉力，即 <code>3 kgw</code>。因此，合力為 0 kgw，摩擦力為 3 kgw。故選 <strong>(B)</strong>。"
+      },
+      {
+        id: 11,
+        year: "108",
+        difficulty: "easy",
+        diffLabel: "易",
+        source: "108 學年度下學期第二次段考精選",
+        text: "小華利用彈簧秤水平拉動木塊以進行摩擦力實驗，他記錄木塊開始移動前的拉力與狀態。當他逐漸增加拉力，彈簧秤讀數依序為 10 gw、20 gw、30 gw 時木塊均靜止不动。當讀數達到 40 gw 時，木塊突然開始滑動，且隨後只要維持 35 gw 的拉力就能使木塊保持等速前進。請問：當彈簧秤讀數為 25 gw 時，木塊所受的摩擦力為多少 gw？",
+        options: [
+          "25 gw",
+          "35 gw",
+          "40 gw",
+          "0 gw"
+        ],
+        correctAnswer: 0, // Index 0 is A
+        explanation: "根據實驗記錄，當拉力達到 40 gw 時木塊才開始滑動，這代表該接觸面的<strong>最大靜摩擦力為 40 gw</strong>。<br>當彈簧秤讀數為 25 gw 時，因為 <code>25 gw < 最大靜摩擦力 40 gw</code>，木塊依然會保持靜止不動。物體靜止時，其所受到的靜摩擦力大小會自動與水平外力（拉力）大小相等。因此拉力為 25 gw 時，靜摩擦力就是 <code>25 gw</code>。故選 <strong>(A)</strong>。"
+      },
+      {
+        id: 12,
+        year: "112",
+        difficulty: "medium",
+        diffLabel: "中",
+        source: "112 學年度下學期期末考精選",
+        text: "一個重量為 3 kgw 的盆栽靜置於傾斜的坡道上，此時盆栽沒有下滑。請問關於此時盆栽受到的摩擦力，下列敘述何者正確？",
+        options: [
+          "盆栽沒有滑動，因此盆栽沒有受到摩擦力作用",
+          "盆栽所受摩擦力大小必定大於 3 kgw",
+          "盆栽所受摩擦力方向沿斜面向上，且與重力的下滑分力平衡",
+          "盆栽所受摩擦力方向垂直斜面向上，與正向力平衡"
+        ],
+        correctAnswer: 2, // Index 2 is C
+        explanation: "盆栽放在斜面上，會受到向下的重力作用，因而產生一個沿斜面向下運動的下滑趨勢。既然盆栽靜止沒有下滑，表示一定存在一個與其下滑趨勢相反的<strong>靜摩擦力</strong>在支撐它，防止其滑動。<br>摩擦力的作用方向恆與物體相對滑動的趨勢方向相反，因為下滑趨勢是沿斜面向下，所以靜摩擦力方向為<strong>沿斜面向上</strong>，且其大小與重力沿斜面向下的分力相等，達到力平衡。故選 <strong>(C)</strong>。"
+      },
+      {
+        id: 13,
+        year: "112",
+        difficulty: "hard",
+        diffLabel: "難",
+        source: "112 學年度下學期第二次段考精選",
+        text: "下圖是小明在相同水平桌面上，以同一個木塊進行「摩擦力與外力關係」所得的實驗曲線。若原本未放置砝碼時最大靜摩擦力為 <code>f_max</code>。當他在木塊上放置一個重 50g 的砝碼後，重做實驗發現最大靜摩擦力變為原來的 1.5 倍。請問原木塊的重量為多少公克重？",
+        hasDiagram: true,
+        diagramType: "curve",
+        options: [
+          "50 gw",
+          "100 gw",
+          "150 gw",
+          "200 gw"
+        ],
+        correctAnswer: 1, // Index 1 is B
+        explanation: "最大靜摩擦力 (f_max) 與接觸面間的正向力 (N) 成正比。在水平桌面上，正向力即為「木塊與上方砝碼的總重量」。<br>設原本未放置砝碼時，木塊重為 <code>W gw</code>，此時最大靜摩擦力為 f_max。<br>當木塊上方疊加一個 50g 砝碼後，正向力變為 <code>(W + 50) gw</code>，最大靜摩擦力變為 1.5 倍。<br>由於比例關係，有：<br><code>(W + 50) / W = 1.5</code><br><code>W + 50 = 1.5W</code><br><code>0.5W = 50</code><br><code>W = 100 gw</code>。<br>因此，原木塊的重量為 100 gw。故選 <strong>(B)</strong>。"
+      },
+      {
+        id: 14,
+        year: "111",
+        difficulty: "medium",
+        diffLabel: "中",
+        source: "111 學年度下學期第二次段考精選",
+        text: "學校舉辦班際拔河比賽，八年級理化老師在一旁指導說：「拔河比賽要獲勝，關鍵在於腳底與地面之間的摩擦力！」請問下列何種做法可以有效幫助班級在拔河比賽中獲得勝利？",
+        options: [
+          "全體隊員應選擇鞋底紋路已被磨平的運動鞋以減少前進阻力",
+          "全體隊員盡量站在較為光滑的草地上以便於用力向後拉扯",
+          "全體隊員身體應適度向後傾斜，並用力向下踩蹬地面以增加鞋底與地面的正向力",
+          "全體隊員在拉繩時，應在手上和繩子接觸處塗抹潤滑油，以便用力拉扯"
+        ],
+        correctAnswer: 2, // Index 2 is C
+        explanation: "拔河比賽的勝負關鍵在於「<strong>隊伍與地面之間的最大靜摩擦力</strong>」。哪一隊能提供更大的最大靜摩擦力，就不容易被對方拉動。<br>最大靜摩擦力與接觸面粗糙度及正向力成正比。<br>(C) 全體隊員身體向後傾斜並用力下蹬地面，利用下踩的反作用力能顯著<strong>增加鞋底與地面間的正向力</strong>，進而大幅提升最大靜摩擦力上限，是致勝的物理原理。而磨平鞋底、光滑草地或塗潤滑油都會降低粗糙度或增加手滑，導致失敗。故選 <strong>(C)</strong>。"
+      },
+      {
+        id: 15,
+        year: "110",
+        difficulty: "medium",
+        diffLabel: "中",
+        source: "110 學年度下學期第二次段考精選",
+        text: "小華用 25 kgw 的水平推力，推著一個重 40 kgw 的鐵箱在粗糙走廊上做向右的「等加速度」運動。若隨後他將水平推力增加為 35 kgw，此時鐵箱在運動過程中所受到的「動摩擦力」大小與方向將會如何變化？",
+        options: [
+          "變大，因為推力變大，摩擦力也隨之變大",
+          "變小，因為鐵箱運動速度變快，摩擦阻力會變小",
+          "不變，因為動摩擦力僅取決於接觸面粗糙度與正向力，與施力大小無關",
+          "變為 0，因為施力大於最大靜摩擦力後，物體便不再受任何摩擦阻礙"
+        ],
+        correctAnswer: 2, // Index 2 is C
+        explanation: "物體在滑動狀態下所受到的<strong>動摩擦力</strong>，其大小只取決於<strong>接觸面的粗糙程度</strong>以及<strong>正向力</strong>的大小。<br>只要接觸面的性質（鐵箱與水泥地板）以及正向力（鐵箱的總重量 40 kgw）在過程中沒有發生改變，動摩擦力的數值就保持定值，與鐵箱的<strong>運動速度快慢</strong>、物體是等速還是等加速、以及<strong>水平推力的大小</strong>完全無關。因此，推力增加時，動摩擦力依然不變。故選 <strong>(C)</strong>。"
+      }
+    ];
+
+    // --------------------------------------------------------------------------
+    // 8.2 SVG 圖形渲染函數
+    // --------------------------------------------------------------------------
+    function getDiagramSVG(type) {
+      if (type === 'dictionary') {
+        return '<svg width="320" height="240" viewBox="0 0 320 240">' +
+          '<rect width="320" height="240" fill="none" />' +
+          '<rect x="250" y="20" width="40" height="200" fill="#4b5563" rx="4" />' +
+          '<line x1="250" y1="20" x2="250" y2="220" stroke="#9ca3af" stroke-width="2" />' +
+          '<path d="M250,40 L290,20 M250,80 L290,60 M250,120 L290,100 M250,160 L290,140 M250,200 L290,180" stroke="rgba(255,255,255,0.1)" stroke-width="2" />' +
+          '<text x="270" y="235" fill="#9ca3af" font-size="11" text-anchor="middle" font-family="sans-serif">牆壁 (Wall)</text>' +
+          '<rect x="120" y="60" width="80" height="120" fill="#b91c1c" rx="8" stroke="#ef4444" stroke-width="2" />' +
+          '<rect x="130" y="70" width="60" height="100" fill="none" stroke="rgba(255,255,255,0.2)" stroke-width="1" />' +
+          '<rect x="140" y="80" width="40" height="15" fill="#fbbf24" rx="2" />' +
+          '<text x="160" y="91" fill="#1e293b" font-size="10" font-weight="bold" text-anchor="middle" font-family="sans-serif">字典</text>' +
+          '<line x1="140" y1="120" x2="180" y2="120" stroke="rgba(255,255,255,0.4)" stroke-width="2" />' +
+          '<line x1="140" y1="135" x2="180" y2="135" stroke="rgba(255,255,255,0.4)" stroke-width="2" />' +
+          '<line x1="140" y1="150" x2="165" y2="150" stroke="rgba(255,255,255,0.4)" stroke-width="2" />' +
+          '<path d="M160,180 L160,220" stroke="#ef4444" stroke-width="3" stroke-linecap="round" fill="none" />' +
+          '<path d="M155,212 L160,220 L165,212" stroke="#ef4444" stroke-width="3" stroke-linecap="round" fill="none" />' +
+          '<text x="172" y="215" fill="#ef4444" font-size="12" font-weight="bold" font-family="sans-serif">重力 W = 500 gw</text>' +
+          '<path d="M160,60 L160,20" stroke="#10b981" stroke-width="3" stroke-linecap="round" fill="none" />' +
+          '<path d="M155,28 L160,20 L165,28" stroke="#10b981" stroke-width="3" stroke-linecap="round" fill="none" />' +
+          '<text x="172" y="32" fill="#10b981" font-size="12" font-weight="bold" font-family="sans-serif">摩擦力 f</text>' +
+          '<path d="M30,120 L110,120" stroke="#3b82f6" stroke-width="3" stroke-linecap="round" fill="none" />' +
+          '<path d="M102,115 L110,120 L102,125" stroke="#3b82f6" stroke-width="3" stroke-linecap="round" fill="none" />' +
+          '<text x="70" y="110" fill="#3b82f6" font-size="12" font-weight="bold" text-anchor="middle" font-family="sans-serif">推力 F = 1000 gw</text>' +
+          '</svg>';
+      } else if (type === 'brick') {
+        return '<svg width="450" height="150" viewBox="0 0 450 150">' +
+          '<line x1="10" y1="120" x2="440" y2="120" stroke="#4b5563" stroke-width="3" />' +
+          '<g transform="translate(10, 0)">' +
+          '<ellipse cx="60" cy="120" rx="45" ry="4" fill="rgba(0,0,0,0.3)" />' +
+          '<path d="M20,100 L100,100 L100,118 L20,118 Z" fill="#b91c1c" stroke="#7f1d1d" stroke-width="1" />' +
+          '<path d="M20,100 L40,82 L120,82 L100,100 Z" fill="#ef4444" stroke="#7f1d1d" stroke-width="1" />' +
+          '<path d="M100,100 L120,82 L120,100 L100,118 Z" fill="#dc2626" stroke="#7f1d1d" stroke-width="1" />' +
+          '<text x="65" y="140" fill="#9ca3af" font-size="12" font-weight="bold" text-anchor="middle" font-family="sans-serif">平放 f₁</text>' +
+          '</g>' +
+          '<g transform="translate(160, 0)">' +
+          '<ellipse cx="60" cy="120" rx="45" ry="4" fill="rgba(0,0,0,0.3)" />' +
+          '<path d="M20,85 L100,85 L100,118 L20,118 Z" fill="#b91c1c" stroke="#7f1d1d" stroke-width="1" />' +
+          '<path d="M20,85 L35,70 L115,70 L100,85 Z" fill="#ef4444" stroke="#7f1d1d" stroke-width="1" />' +
+          '<path d="M100,85 L115,70 L115,103 L100,118 Z" fill="#dc2626" stroke="#7f1d1d" stroke-width="1" />' +
+          '<text x="65" y="140" fill="#9ca3af" font-size="12" font-weight="bold" text-anchor="middle" font-family="sans-serif">側放 f₂</text>' +
+          '</g>' +
+          '<g transform="translate(310, 0)">' +
+          '<ellipse cx="50" cy="120" rx="35" ry="4" fill="rgba(0,0,0,0.3)" />' +
+          '<path d="M20,40 L60,40 L60,118 L20,118 Z" fill="#b91c1c" stroke="#7f1d1d" stroke-width="1" />' +
+          '<path d="M20,40 L35,25 L75,25 L60,40 Z" fill="#ef4444" stroke="#7f1d1d" stroke-width="1" />' +
+          '<path d="M60,40 L75,25 L75,103 L60,118 Z" fill="#dc2626" stroke="#7f1d1d" stroke-width="1" />' +
+          '<text x="45" y="140" fill="#9ca3af" font-size="12" font-weight="bold" text-anchor="middle" font-family="sans-serif">立放 f₃</text>' +
+          '</g>' +
+          '</svg>';
+      } else if (type === 'curve') {
+        return '<svg width="360" height="240" viewBox="0 0 360 240">' +
+          '<line x1="50" y1="40" x2="330" y2="40" stroke="rgba(255,255,255,0.05)" stroke-width="1" />' +
+          '<line x1="50" y1="90" x2="330" y2="90" stroke="rgba(255,255,255,0.05)" stroke-width="1" />' +
+          '<line x1="50" y1="140" x2="330" y2="140" stroke="rgba(255,255,255,0.05)" stroke-width="1" />' +
+          '<line x1="50" y1="190" x2="330" y2="190" stroke="rgba(255,255,255,0.1)" stroke-width="1" />' +
+          '<line x1="50" y1="40" x2="50" y2="190" stroke="rgba(255,255,255,0.1)" stroke-width="1" />' +
+          '<line x1="170" y1="40" x2="170" y2="190" stroke="rgba(255,255,255,0.05)" stroke-width="1" />' +
+          '<line x1="290" y1="40" x2="290" y2="190" stroke="rgba(255,255,255,0.05)" stroke-width="1" />' +
+          '<line x1="50" y1="190" x2="340" y2="190" stroke="#9ca3af" stroke-width="2" />' +
+          '<line x1="50" y1="30" x2="50" y2="190" stroke="#9ca3af" stroke-width="2" />' +
+          '<path d="M335,185 L340,190 L335,195" fill="none" stroke="#9ca3af" stroke-width="2" />' +
+          '<path d="M45,35 L50,30 L55,35" fill="none" stroke="#9ca3af" stroke-width="2" />' +
+          '<text x="340" y="210" fill="#9ca3af" font-size="11" text-anchor="end" font-family="sans-serif">水平拉力 (Pulling Force)</text>' +
+          '<text x="40" y="25" fill="#9ca3af" font-size="11" font-family="sans-serif">摩擦力 (Friction)</text>' +
+          '<path d="M50,190 L170,70 L170,110 L310,110" fill="none" stroke="#f43f5e" stroke-width="3" stroke-linejoin="round" />' +
+          '<circle cx="170" cy="70" r="5" fill="#fbbf24" stroke="#f43f5e" stroke-width="2" />' +
+          '<line x1="50" y1="70" x2="170" y2="70" stroke="rgba(251,191,36,0.5)" stroke-dasharray="3,3" />' +
+          '<text x="38" y="74" fill="#fbbf24" font-size="11" font-weight="bold" font-family="sans-serif">f_max</text>' +
+          '<circle cx="230" cy="110" r="4" fill="#3b82f6" />' +
+          '<line x1="50" y1="110" x2="170" y2="110" stroke="rgba(59,130,246,0.5)" stroke-dasharray="3,3" />' +
+          '<text x="38" y="114" fill="#3b82f6" font-size="11" font-weight="bold" font-family="sans-serif">f_k</text>' +
+          '<text x="110" y="115" fill="#f43f5e" font-size="11" transform="rotate(-45 110 115)" font-family="sans-serif">靜止狀態 (f_s = F)</text>' +
+          '<text x="180" y="65" fill="#fbbf24" font-size="11" font-weight="bold" font-family="sans-serif">最大靜摩擦力</text>' +
+          '<text x="245" y="102" fill="#3b82f6" font-size="11" font-weight="bold" font-family="sans-serif">動摩擦力 (滑動)</text>' +
+          '</svg>';
+      }
+      return '';
+    }
+
+    // --------------------------------------------------------------------------
+    // 8.3 互動與渲染邏輯 (ES5 完美相容)
+    // --------------------------------------------------------------------------
+    var answeredQuestions = {}; // Tracks user answers: { questionId: { isCorrect: true/false, selectedOption: index } }
+    var currentFilter = 'all';
+
+    // Elements
+    var questionsContainer = document.getElementById('questionsContainer');
+    var radialProgressBar = document.getElementById('radialProgressBar');
+    var scorePercentageText = document.getElementById('scorePercentage');
+    var statAnsweredText = document.getElementById('statAnswered');
+    var statCorrectText = document.getElementById('statCorrect');
+    var statIncorrectText = document.getElementById('statIncorrect');
+    var badgeIcon = document.getElementById('badgeIcon');
+    var badgeName = document.getElementById('badgeName');
+    var badgeDesc = document.getElementById('badgeDesc');
+
+    // Count badges and initialize lists
+    function updateCounts() {
+      document.getElementById('countAll').innerText = questionsData.length;
+      var years = ['112', '111', '110', '109', '108'];
+      for (var i = 0; i < years.length; i++) {
+        var year = years[i];
+        var count = 0;
+        for (var j = 0; j < questionsData.length; j++) {
+          if (questionsData[j].year === year) {
+            count++;
+          }
+        }
+        document.getElementById('count' + year).innerText = count;
+      }
+    }
+
+    // Dynamic rendering of question cards
+    function renderQuestions() {
+      questionsContainer.innerHTML = '';
+      
+      var filteredData = [];
+      if (currentFilter === 'all') {
+        filteredData = questionsData;
+      } else {
+        for (var i = 0; i < questionsData.length; i++) {
+          if (questionsData[i].year === currentFilter) {
+            filteredData.push(questionsData[i]);
+          }
+        }
+      }
+
+      if (filteredData.length === 0) {
+        questionsContainer.innerHTML = '<div class="no-results">此學年度目前沒有摩擦力題目。</div>';
+        return;
+      }
+
+      for (var idx = 0; idx < filteredData.length; idx++) {
+        var q = filteredData[idx];
+        var card = document.createElement('div');
+        card.className = 'question-card';
+        card.id = 'q-card-' + q.id;
+        
+        // Restore answered state classes
+        if (answeredQuestions[q.id]) {
+          card.className += (answeredQuestions[q.id].isCorrect ? ' answered-correct' : ' answered-incorrect');
+        }
+
+        // Difficulty level styling
+        var diffClass = 'badge-difficulty-' + q.difficulty;
+        
+        // Diagram HTML
+        var diagramHTML = '';
+        if (q.hasDiagram) {
+          diagramHTML = '<div class="diagram-container">' + getDiagramSVG(q.diagramType) + '</div>';
+        }
+
+        // Render multi-choice option list
+        var optionsHTML = '';
+        for (var oIdx = 0; oIdx < q.options.length; oIdx++) {
+          var opt = q.options[oIdx];
+          var btnClass = '';
+          var prefix = String.fromCharCode(65 + oIdx); // A, B, C, D
+          
+          if (answeredQuestions[q.id]) {
+            btnClass += ' disabled';
+            if (oIdx === q.correctAnswer) {
+              btnClass += ' correct';
+            } else if (oIdx === answeredQuestions[q.id].selectedOption) {
+              btnClass += ' incorrect';
+            }
+          }
+
+          optionsHTML += '<button class="option-button' + btnClass + '" onclick="handleAnswer(' + q.id + ', ' + oIdx + ')" data-idx="' + oIdx + '">' +
+            '<span class="option-prefix">' + prefix + '</span>' +
+            '<span>' + opt + '</span>' +
+            '</button>';
+        }
+
+        // Explanation accordion HTML
+        var isShowExpl = answeredQuestions[q.id] ? ' show' : '';
+        var explanationHTML = '<div class="explanation-box' + isShowExpl + '" id="expl-' + q.id + '">' +
+          '<div class="explanation-header">' +
+          '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" stroke-width="2"/><path d="M12 16v-4M12 8h.01" stroke-width="2" stroke-linecap="round"/></svg>' +
+          '觀念解析 (Concept Explanation)' +
+          '</div>' +
+          '<div class="explanation-text">' + q.explanation + '</div>' +
+          '</div>';
+
+        // Card complete template
+        card.innerHTML = '<div class="question-header">' +
+          '<div class="badge-pill-group">' +
+          '<span class="badge-pill badge-year">' + q.source + '</span>' +
+          '<span class="badge-pill ' + diffClass + '">難易度：' + q.diffLabel + '</span>' +
+          '</div>' +
+          '<div class="question-number">Question #' + (idx + 1) + '</div>' +
+          '</div>' +
+          '<div class="question-text">' + q.text + '</div>' +
+          diagramHTML +
+          '<div class="options-grid">' + optionsHTML + '</div>' +
+          explanationHTML;
+
+        questionsContainer.appendChild(card);
+      }
+    }
+
+    // Handle user clicks on choices
+    window.handleAnswer = function(questionId, selectedOptIdx) {
+      // If already answered, do nothing
+      if (answeredQuestions[questionId]) return;
+
+      var q = null;
+      for (var i = 0; i < questionsData.length; i++) {
+        if (questionsData[i].id === questionId) {
+          q = questionsData[i];
+          break;
+        }
+      }
+      if (!q) return;
+
+      var isCorrect = selectedOptIdx === q.correctAnswer;
+
+      // Save answer
+      answeredQuestions[questionId] = {
+        isCorrect: isCorrect,
+        selectedOption: selectedOptIdx
+      };
+
+      // Play card visual effects
+      var card = document.getElementById('q-card-' + questionId);
+      if (card) {
+        if (isCorrect) {
+          card.classList.add('answered-correct');
+        } else {
+          card.classList.add('answered-incorrect');
+        }
+
+        // Update options buttons inside this card immediately
+        var optionBtns = card.querySelectorAll('.option-button');
+        for (var j = 0; j < optionBtns.length; j++) {
+          var btn = optionBtns[j];
+          btn.classList.add('disabled');
+          var btnIdx = parseInt(btn.getAttribute('data-idx'));
+          if (btnIdx === q.correctAnswer) {
+            btn.classList.add('correct');
+          } else if (btnIdx === selectedOptIdx) {
+            btn.classList.add('incorrect');
+          }
+        }
+      }
+
+      // Expand explanation accordion smoothly
+      var explBox = document.getElementById('expl-' + questionId);
+      if (explBox) {
+        explBox.classList.add('show');
+      }
+
+      // Update scoreboard dashboard stats
+      updateDashboard();
+    };
+
+    // Update scoreboard, progress ring and medal badges
+    function updateDashboard() {
+      var answeredList = [];
+      var keys = Object.keys(answeredQuestions);
+      for (var k = 0; k < keys.length; k++) {
+        answeredList.push(answeredQuestions[keys[k]]);
+      }
+
+      var answeredCount = answeredList.length;
+      
+      var correctCount = 0;
+      for (var c = 0; c < answeredList.length; c++) {
+        if (answeredList[c].isCorrect) {
+          correctCount++;
+        }
+      }
+      var incorrectCount = answeredCount - correctCount;
+
+      // Update basic numbers
+      statAnsweredText.innerText = answeredCount;
+      statCorrectText.innerText = correctCount;
+      statIncorrectText.innerText = incorrectCount;
+
+      // Calculate accuracy
+      var accuracy = answeredCount === 0 ? 0 : Math.round((correctCount / answeredCount) * 100);
+      scorePercentageText.innerText = accuracy + '%';
+
+      // Update Radial Progress Ring Dash Offset
+      var offset = 440 - (440 * accuracy) / 100;
+      radialProgressBar.style.strokeDashoffset = offset;
+
+      // Update Medal Badges according to progress & accuracy
+      updateBadges(answeredCount, correctCount, accuracy);
+    }
+
+    // Dynamic virtual badge logic
+    function updateBadges(answeredCount, correctCount, accuracy) {
+      var iconColor = '#9ca3af'; // Bronze/Muted
+      var titleName = '力學萌新';
+      var descriptionText = '起步走！摩擦力的世界大門已為你開啟。';
+
+      if (answeredCount >= 3 && answeredCount < 8) {
+        titleName = '靜力初學者';
+        descriptionText = '做得好！你已經學會辨別物體受力方向與基本靜力學。';
+        iconColor = '#60a5fa'; // Blue
+      } else if (answeredCount >= 8 && answeredCount < 15) {
+        if (accuracy >= 80) {
+          titleName = '摩擦力專家';
+          descriptionText = '太厲害了！你對最大靜摩擦力與動摩擦力的轉換瞭如指掌。';
+          iconColor = '#fbbf24'; // Amber Gold
+        } else {
+          titleName = '物理實踐家';
+          descriptionText = '持續練習！多分析題目中的力圖，你將會更上一層樓。';
+          iconColor = '#a78bfa'; // Violet
+        }
+      } else if (answeredCount === 15) {
+        if (accuracy === 100) {
+          titleName = '🏆 摩擦力大師';
+          descriptionText = '神人降臨！15道五福國中歷屆高難度摩擦力真題全對，牛頓都會為你鼓掌！';
+          iconColor = '#f59e0b'; // Premium Gold
+        } else if (accuracy >= 80) {
+          titleName = '🥇 力學守護者';
+          descriptionText = '優秀！你以極高的正確率完成了五下理化力學試卷，段考滿分在望！';
+          iconColor = '#10b981'; // Emerald
+        } else {
+          titleName = '🥈 物理開拓者';
+          descriptionText = '挑戰成功！你已攻克全部15道摩擦力歷屆段考題，已做足萬全準備！';
+          iconColor = '#6366f1'; // Indigo
+        }
+      }
+
+      // Update badge display dynamically
+      badgeName.innerText = titleName;
+      badgeDesc.innerText = descriptionText;
+      
+      var path = badgeIcon.querySelector('path');
+      if (path) {
+        path.setAttribute('stroke', iconColor);
+      }
+      badgeIcon.style.filter = 'drop-shadow(0 0 12px ' + iconColor + ')';
+    }
+
+    // --------------------------------------------------------------------------
+    // 8.4 事件監聽 (Filters & Accordions)
+    // --------------------------------------------------------------------------
+    // Year filter click events
+    var filterBtns = document.querySelectorAll('.filter-btn');
+    for (var i = 0; i < filterBtns.length; i++) {
+      (function(btn) {
+        btn.addEventListener('click', function() {
+          for (var j = 0; j < filterBtns.length; j++) {
+            filterBtns[j].classList.remove('active');
+          }
+          btn.classList.add('active');
+          
+          currentFilter = btn.getAttribute('data-filter');
+          renderQuestions();
+        });
+      })(filterBtns[i]);
+    }
+
+    // Interactive Accordion in Footer
+    var accordionHeaders = document.querySelectorAll('.accordion-header');
+    for (var i = 0; i < accordionHeaders.length; i++) {
+      (function(header) {
+        header.addEventListener('click', function() {
+          var item = header.parentElement;
+          var isActive = item.classList.contains('active');
+          
+          // Close all accordions
+          var accordionItems = document.querySelectorAll('.accordion-item');
+          for (var j = 0; j < accordionItems.length; j++) {
+            accordionItems[j].classList.remove('active');
+          }
+          
+          // If clicked was not active, open it
+          if (!isActive) {
+            item.classList.add('active');
+          }
+        });
+      })(accordionHeaders[i]);
+    }
+
+    // Initialize application
+    updateCounts();
+    renderQuestions();
+    updateDashboard(); // Initial progress offset animation
+    </script>
+</body>
+</html>
